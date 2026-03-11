@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Yasmin - De: Oliver</title>
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/5166/5166470.png" type="image/png">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Special+Elite&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <div id="preloader">
+        <div class="loader-content">
+            <span class="typewriter-icon">✒️</span>
+            <p id="preloader-text">Sintonizando conexão com a Alouette...</p>
+            <button id="start-btn" style="display: none;">Abrir Correspondência</button>
+        </div>
+    </div>
+
+    <audio id="sfx-typewriter" loop src="https://actions.google.com/sounds/v1/foley/typing_on_a_typewriter.ogg"></audio>
+    
+    <div class="film-grain"></div>
+    <div class="overlay-texture"></div>
+    <div class="fog"></div>
+
+    <div class="music-player" id="player-btn">
+        <div class="play-btn">▶</div>
+        <div class="audio-waves">
+            <span></span><span></span><span></span><span></span>
+        </div>
+        <div class="music-info">Tocar Trilha Sonora</div>
+        <audio id="bg-music" loop src="musica.mp3"></audio>
+    </div>
+
+    <section class="hero parallax-section">
+        <div class="parallax-bg" id="hero-bg"></div>
+        <h1 class="reveal">Divinos Rivais</h1>
+        <div class="subtitle reveal" style="transition-delay: 0.3s;">Sob a sombra de Enva e Dacre, encontrei meu refúgio em você.</div>
+        <div class="scroll-indicator reveal" style="transition-delay: 1.2s;">
+            <span>Deslize devagar</span>
+            <div class="scroll-arrow"></div>
+        </div>
+    </section>
+
+    <section class="newspaper-section">
+        <div class="newspaper-clipping reveal">
+            <div class="news-header">A GAZETA DE OATH</div>
+            <div class="news-date">Edição Especial - A Trégua</div>
+            <h2 class="news-headline">O Amor Em Tempos De Guerra</h2>
+            <p class="news-text">
+                ATENÇÃO, ATENÇÃO! Interrompemos o toque das sirenes e o avanço das frentes de batalha para um comunicado urgente. Fontes (vozes na minha cabeça)  afirmam que, através da magia silenciosa das máquinas Alouette, dois corações forjaram um tratado!
+            </p>
+        </div>
+    </section>
+
+    <section class="correspondents-section">
+        <div class="aliases-container reveal">
+            <div class="alias-title">Nossos apelidos</div>
+            <div class="alias-names">macaquinha <span>&</span> olivi</div>
+        </div>
+
+        <div class="gallery-container">
+            <div class="notes-wrapper">
+                <div class="note note-1 reveal">"Eu gosto de você, oliver."</div>
+                <div class="note note-2 reveal" style="transition-delay: 0.5s;">"Quer ir call?"</div>
+                <div class="note note-3 reveal" style="transition-delay: 1s;">"Amo tomar jurupemba"</div>
+            </div>
+
+            <div class="polaroid iris reveal" style="transition-delay: 0.2s;">
+                <div class="glare"></div>
+                <img src="iris.jpg" alt="Iris">
+                <p>Yasmin - minha limdinha</p>
+            </div>
+            
+            <div class="polaroid roman reveal" style="transition-delay: 0.4s;">
+                <div class="glare"></div>
+                <img src="roman.png" alt="Roman">
+                <p>Oliver - eu rs</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="envelopes-section">
+        <div class="aliases-container reveal">
+            <div class="alias-title">Cartas Interceptadas</div>
+            <p style="text-align: center; font-size: 1.6rem; color: var(--gold); font-style: italic; max-width: 600px; margin: 0 auto;">Pequenos rascunhos que a minha máquina de escrever tentou esconder. (Clique para ler)</p>
+        </div>
+        
+        <div class="envelopes-container">
+            <div class="envelope-card reveal fade-up" style="transition-delay: 0.2s;">
+                <div class="envelope-inner">
+                    <div class="envelope-front">💌<br><span style="font-size: 1rem; font-family: 'Cinzel', serif;">Para Yasmin</span></div>
+                    <div class="envelope-back">
+                        <p>"Eu amo o jeito que você..." <br><br><i>Ri pra tudo.</i></p>
+                    </div>
+                </div>
+            </div>
+            <div class="envelope-card reveal fade-up" style="transition-delay: 0.4s;">
+                <div class="envelope-inner">
+                    <div class="envelope-front">💌<br><span style="font-size: 1rem; font-family: 'Cinzel', serif;">Segredo #2</span></div>
+                    <div class="envelope-back">
+                        <p>"Mesmo nos dias difíceis, o seu sorriso é..." <br><br><i>a coisa mais linda que eu posso ver.</i></p>
+                    </div>
+                </div>
+            </div>
+            <div class="envelope-card reveal fade-up" style="transition-delay: 0.6s;">
+                <div class="envelope-inner">
+                    <div class="envelope-front">💌<br><span style="font-size: 1rem; font-family: 'Cinzel', serif;">Leia-me</span></div>
+                    <div class="envelope-back">
+                        <p>"conversar com você é a melhor parte dos meus dias."</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="familiars-section">
+        <div class="reveal">
+            <div class="alias-title" style="margin-bottom: 20px;">Os guardiões sagrados!!</div>
+            <p style="text-align: center; font-size: 1.6rem; max-width: 700px; margin: 0 auto 50px auto; color: var(--gold); line-height: 1.5;">Porque nenhuma trincheira é segura (e nem a nossa cama é quentinha o suficiente) sem os nossos aliados mais fiéis e fofos vigiando nosso sono.</p>
+        </div>
+        <div class="cats-gallery">
+            <div class="cat-polaroid reveal fade-up" style="transition-delay: 0.1s;">
+                <div class="glare"></div>
+                <img src="duda.png" alt="Duda">
+                <p>Duda 🐾</p>
+            </div>
+            <div class="cat-polaroid reveal fade-up" style="transition-delay: 0.3s;">
+                <div class="glare"></div>
+                <img src="sky.png" alt="Sky">
+                <p>Sky 🐾</p>
+            </div>
+            <div class="cat-polaroid reveal fade-up" style="transition-delay: 0.7s;">
+                <div class="glare"></div>
+                <img src="lily.jpg" alt="Lily">
+                <p>Lily 🐾</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="memories-section">
+        <div class="aliases-container reveal">
+            <div class="alias-title">Fragmentos da Linha de Frente</div>
+            <p style="text-align: center; font-size: 1.6rem; color: var(--gold); font-style: italic; max-width: 600px; margin: 0 auto;">Pequenos momentos em que o mundo parou lá fora e só existia a gente.</p>
+        </div>
+        
+        <div class="memories-grid">
+            <div class="memory-card reveal fade-up" style="transition-delay: 0.1s;">
+                <div class="glare"></div>
+                <img src="LINK_DA_FOTO_DE_VOCES_AQUI.jpg" alt="Nossa Memória">
+                <p>O dia em que... a gente se confessou.</p>
+            </div>
+            <div class="memory-card reveal fade-up" style="transition-delay: 0.3s;">
+                <div class="glare"></div>
+                <img src="LINK_DA_FOTO_DE_VOCES_AQUI.jpg" alt="Nossa Memória">
+                <p>Quando a gente ia call de madrugada.</p>
+            </div>
+            <div class="memory-card reveal fade-up" style="transition-delay: 0.5s;">
+                <div class="glare"></div>
+                <img src="LINK_DA_FOTO_DE_VOCES_AQUI.jpg" alt="Nossa Memória">
+                <p>Tudo que a gente fazia ou faz.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="treaty-section">
+        <div class="treaty-paper reveal">
+            <h2 class="treaty-title">Os Tratados do Refúgio</h2>
+            <div class="treaty-divider"></div>
+            <p class="treaty-intro">Assinado e selado sob a proteção das máquinas Alouette, nós juramos:</p>
+            
+            <ul class="treaty-list">
+                <li class="reveal fade-up" style="transition-delay: 0.2s;">
+                    <span>I.</span> Prometo sempre ser o seu correspondente favorito, mesmo quando a gente estiver sentado lado a lado.
+                </li>
+                <li class="reveal fade-up" style="transition-delay: 0.4s;">
+                    <span>II.</span> Prometo que, não importa o quão difícil seja a batalha lá fora, meu refúgio sempre será você.
+                </li>
+                <li class="reveal fade-up" style="transition-delay: 0.6s;">
+                    <span>III.</span> Prometo te amar em todas as linhas do tempo, em todos os mundos e em todas as páginas escritas.
+                </li>
+            </ul>
+            <div class="treaty-signature">
+                Ass: Y. & O.
+            </div>
+        </div>
+    </section>
+
+    <section class="letter-section">
+        <div class="letter-container reveal" id="area-carta">
+            <div class="wax-seal">Y&O</div>
+            <div id="texto-magico"></div><span class="cursor" id="cursor-id"></span>
+            <div class="invisible-ink-container">
+                <p class="invisible-hint">*Passe a pena aqui sobre a escuridão*</p>
+                <p class="invisible-text">P.S.: Eu contaria as estrelas do céu se isso significasse ter mais tempo com você.</p>
+            </div>
+        </div>
+    </section>
+    
+    <div id="custom-context-menu">
+        <div class="menu-header">✒️ Sistema Alouette</div>
+        <ul>
+            <li>✨ Propriedade da Yasmin</li>
+            <li>💌 Codificado por Oli</li>
+            <li>🔒 Protegido por Magia</li>
+        </ul>
+    </div>
+
+    <div id="secret-easter-egg">
+        <div class="easter-egg-content">
+            <h2 style="font-family: 'Cinzel', serif; color: var(--gold); font-size: 3rem; margin-bottom: 10px;">ACESSO MÁXIMO AUTORIZADO</h2>
+            <p style="font-family: 'Special Elite', monospace; font-size: 1.5rem; color: #fff;">
+                Você encontrou o código oculto da máquina, minha correspondente.<br><br>
+                Eu deixei isso escondido no código-fonte do universo só para te dizer mais uma vez:<br>
+                <span style="color: var(--gold); font-size: 2.5rem; display: block; margin-top: 20px;">Eu te amo além das palavras.</span>
+            </p>
+            <button id="close-secret">Fechar Arquivo Oculto</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
