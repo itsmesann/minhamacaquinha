@@ -1,7 +1,3 @@
-// ========================================================
-// SISTEMAS DE ENGENHARIA AVANÇADA E FEITIÇOS FINAIS
-// ========================================================
-
 window.addEventListener('load', () => {
     setTimeout(() => {
         const preloaderText = document.getElementById('preloader-text');
@@ -104,10 +100,6 @@ if(playerBtn) {
         isPlaying = !isPlaying;
     });
 }
-
-/* ========================================================
-   CORREÇÃO DE BUGS DE CELULAR (TRAVA DE PC)
-   ======================================================== */
 if (window.innerWidth > 768) {
     const magneticElements = document.querySelectorAll('#start-btn, .music-player');
     magneticElements.forEach(el => {
@@ -304,14 +296,10 @@ document.addEventListener("visibilitychange", () => {
     if (document.hidden) {
         document.title = "💌 Volte, minha correspondente...";
     } else {
-        document.title = "✨ Sua carta te aguarda!";
+        document.title = "Espero que você goste!";
         setTimeout(() => { document.title = tituloOriginal; }, 2500);
     }
 });
-
-/* ========================================================
-   RELÓGIO DE OATH, CARTA E A CHUVA DE LUZ
-   ======================================================== */
 const horaAtual = new Date().getHours();
 let saudacaoTemporal = "Bom dia";
 if (horaAtual >= 12 && horaAtual < 18) saudacaoTemporal = "Boa tarde!";
@@ -359,8 +347,6 @@ function digitar() {
         const cursorId = document.getElementById('cursor-id');
         if(cursorId) cursorId.style.display = 'none';
         if(sfxTypewriter) sfxTypewriter.pause(); 
-        
-        // A CHUVA DE LUZ É DISPARADA AQUI!
         dispararChuvaDeLuz();
     }
 }
@@ -375,4 +361,5 @@ const observadorCarta = new IntersectionObserver((entries) => {
 }, { threshold: 0.5 });
 
 const areaCarta = document.getElementById('area-carta');
+
 if(areaCarta) observadorCarta.observe(areaCarta);
